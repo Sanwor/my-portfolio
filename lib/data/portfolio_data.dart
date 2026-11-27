@@ -126,6 +126,17 @@ class PortfolioData {
       githubUrl: 'https://github.com/Sanwor/lodge-app',
       imageAsset: '',
     ),
+    ProjectModel(
+      title: 'Weather App',
+      subtitle: 'Weather app with real time weather data of every city',
+      features: [
+        'Developed weather app with the real time weather data of every city using openweather api.',
+        // '',
+      ],
+      technologies: ['Flutter', 'State Management','Lottie Animation'],
+      githubUrl: 'https://github.com/Sanwor/Weather-App',
+      imageAsset: 'assets/images/weather_app.png',
+    ),
   ];
 
   // Skills
