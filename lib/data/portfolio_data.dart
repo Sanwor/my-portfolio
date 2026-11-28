@@ -26,6 +26,11 @@ class PortfolioData {
   static const String github = 'https://github.com/Sanwor';
   static const String linkedin = 'https://linkedin.com/in/sanwor-rajbhandari-756428228/';
 
+  // CV shown in the "View my professional work" popup.
+  // Drop the PDF at this path (no spaces in the file name) and restart the app.
+  static const String cvAssetPath = 'assets/cv/Sanwor_Rajbhandari_Resume.pdf';
+  static const String cvFileName = 'Sanwor_Rajbhandari_CV.pdf';
+
   /// Updated to getter to interpolate dynamic experience
   static String get aboutMe => 
   'I’m Sanwor Rajbhandari, a Flutter developer based in ' 

@@ -6,6 +6,7 @@ import '../../controllers/portfolio_controller.dart';
 import '../../utils/breakpoints.dart';
 import '../../utils/constants.dart';
 import '../../utils/fades.dart';
+import '../../widgets/cv/cv_cta_card.dart';
 import '../../widgets/project_card.dart';
 
 class ProjectsSection extends GetView<PortfolioController> {
@@ -115,9 +116,9 @@ class ProjectsSection extends GetView<PortfolioController> {
           child: SizedBox(
             width: isTablet ? 560 : 650,
             child: Text(
-              'A selection of products I have built, '
-              'shipped, and explored, covering real-world '
-              'applications, academic work, and personal projects.',
+              'A selection of personal and academic projects I have '
+              'designed, built, and explored. My professional work '
+              'lives in my CV.',
               style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                     fontSize: isTablet ? 17 : 18,
                     height: 1.7,
@@ -136,6 +137,11 @@ class ProjectsSection extends GetView<PortfolioController> {
           context,
           availableWidth,
           isMobile: false,
+        ),
+        SizedBox(height: isTablet ? 32 : 40),
+        FadeInUp(
+          duration: const Duration(milliseconds: 900),
+          child: const CvCtaCard(),
         ),
       ],
     );
@@ -161,9 +167,8 @@ class ProjectsSection extends GetView<PortfolioController> {
         FadeInUp(
           delay: const Duration(milliseconds: 100),
           child: Text(
-            'A selection of products I have built, '
-            'shipped, and explored across professional, '
-            'academic, and personal work.',
+            'A selection of personal and academic projects I have '
+            'built and explored. My professional work lives in my CV.',
             style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                   fontSize: 16,
                   height: 1.65,
@@ -179,6 +184,11 @@ class ProjectsSection extends GetView<PortfolioController> {
           context,
           MediaQuery.of(context).size.width,
           isMobile: true,
+        ),
+        const SizedBox(height: 28),
+        FadeInUp(
+          duration: const Duration(milliseconds: 900),
+          child: const CvCtaCard(),
         ),
       ],
     );
