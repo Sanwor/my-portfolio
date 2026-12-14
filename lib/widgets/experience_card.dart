@@ -87,7 +87,17 @@ class _ExperienceCardState extends State<ExperienceCard> {
           0,
         ),
         decoration: BoxDecoration(
-          color: backgroundColor,
+          color: widget.isCurrent ? null : backgroundColor,
+          gradient: widget.isCurrent
+              ? LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [
+                    colorScheme.primary.withValues(alpha: 0.13),
+                    colorScheme.surface,
+                  ],
+                )
+              : null,
           borderRadius: BorderRadius.circular(6),
           border: Border.all(
             color: borderColor,
