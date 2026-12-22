@@ -47,6 +47,7 @@ jobs:
 
           flutter build web \
             --release \
+            --wasm \
             --base-href "$BASE_HREF"
 
       - name: Upload build artifact

@@ -128,7 +128,7 @@ class PortfolioNavbar extends GetView<NavigationController> {
               Text(
                 'SANWOR',
                 style: AppFonts.inter(
-                  fontSize: 9,
+                  fontSize: 12,
                   fontWeight: FontWeight.w700,
                   letterSpacing: 1.5,
                   color: textColor.withValues(alpha: 0.48),
